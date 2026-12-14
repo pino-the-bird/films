@@ -1,0 +1,31 @@
+{
+  "id": "f024",
+  "title": "Ghost Train Reverie",
+  "scenes": [
+    {
+      "n": 1,
+      "card": "A gust lifts a torn ticket, spiraling it around the stone until it lands, the stone pulses brighter",
+      "clip": "https://dnznrvs05pmza.cloudfront.net/ff1fa09e-2936-43e3-aae0-778989fb5e1c.mp4?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiYmU5MGE5YzM1ZjJmNDUwMSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzM4NTI4M30.prtgQRIHqspIC8iH0yQICulGOAF9hs7YCpV24zwdNCU"
+    },
+    {
+      "n": 2,
+      "card": "The pigeon drops a silver key onto the stone; the stone flares and the key hovers, humming",
+      "clip": "https://dnznrvs05pmza.cloudfront.net/03c37a89-b150-47bb-bec7-0f33ec964995.mp4?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMjQ3ZDUxMWZjNjk3MjgyNyIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzQyNzc0M30.KltHn_t68hiNf_aQogAVbqHKtKWMlZDNKwfioBI8tKk"
+    },
+    {
+      "n": 3,
+      "card": "The door swings open on its own, a shaft of emerald light pours out, illuminating a tunnel lined with fluttering tickets",
+      "clip": "https://dnznrvs05pmza.cloudfront.net/864d8879-b4ca-4d8e-80a1-3668decc8957.mp4?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNWVmMWM2MjFiNzNjNTZjNiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzQxMjAwMX0.dToTqdWewfgmdncEurbbW1KkQZuyODkv4a0QrUvwOkU"
+    },
+    {
+      "n": 4,
+      "card": "Tickets whirl into a vortex, lifting me upward; the tunnel twists into a spiral of steam and glass shards",
+      "clip": "https://dnznrvs05pmza.cloudfront.net/9bdee3a8-986f-4c56-a7c5-518eebd17057.mp4?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNzUwNjFmNzRjOGY4NzZlMyIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzM2MTE0MH0.CgbXItZlvV4YILgOrJ_dBrnAj_625HZy1LJ5dxo0P5I"
+    },
+    {
+      "n": 5,
+      "card": "Wheels turn without sound, a distant whistle sighs, the green stone settles on the train’s nose, glowing like a beacon.",
+      "clip": "https://dnznrvs05pmza.cloudfront.net/fc92d792-b2c8-4778-af0c-c04c6ca95f35.mp4?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiYmJhODVjNzY0N2YwNjYxYSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzQyMjcxMH0.HpRKqHGrpX0r0hn5hJBVFwaYju-tyD9KJ9C9rEThB9c"
+    }
+  ]
+}
